@@ -2,6 +2,9 @@
 
 > FastAPI platform for evaluating AI agents with scenario registries, run traces, regression diffs, and safe replay previews.
 
+> [!NOTE]
+> **Archived** early prototype (March 2026), continued in [agent-control-plane](https://github.com/danieloza/agent-control-plane), then [AGIP](https://github.com/danieloza/agentic-governance-intelligence-platform). See the [lineage](https://github.com/danieloza/agentic-governance-intelligence-platform#lineage).
+
 ## Why this exists
 
 Most agent demos prove one successful run. Production systems need to answer harder questions:
